@@ -45,3 +45,35 @@ The first version will run offline on personal computers and public information 
 If a journey requires more than one change or falls outside the stored routes, the application will explain that it found no match within its coverage. If a fare record is missing, passengers will still see the journey with the estimate marked “Fare unavailable”.
 
 Passengers will receive the instructions before travelling. Live vehicle tracking, automatic arrival alerts, ticket booking and online payments are outside the scope of the first version.
+
+## 2. Problem Statement
+
+### 2.1 Choosing the right bus at a transfer
+
+“Change at Lagankhel” tells a passenger where to get off the first bus. It leaves two questions unanswered. Which bus should they board next? Which direction should it be heading?
+
+Consider the journey to Gangalal Hospital from Section 1.2. Sajha Yatayat’s Routes 1 and 2 both start at Lagankhel and pass through Teaching Hospital. After Narayan Gopal Chowk, Route 1 continues towards Gongabu Bus Park via Basundhara, while Route 2 continues towards Budhanilkantha via Gangalal Hospital (Sajha Yatayat, n.d.). A passenger who recognises only the shared stops could board the wrong bus and have to change again.
+
+### 2.2 Existing travel information
+
+Sajha Yatayat lists stops in travel order for each route. To work out the connection using that list alone, a passenger must compare routes and check that the second bus reaches the destination after the transfer point. This is harder when the passenger knows a landmark but is unsure which stop serves it.
+
+Passengers may also have difficulty finding information once they reach a stop. In a Kathmandu survey, bus users gave the availability of travel information at stops an average rating of 2.15 out of 5 (Yadav et al., 2025, Table 2).
+
+Baato Maps already offers guidance on which bus, microbus or tempo to take in Kathmandu Valley (Baato, n.d.). My project focuses on passengers who want to check a connection at a terminal without having to compare route lists or use a personal device.
+
+### 2.3 Proposed approach
+
+Kata Jharne will let passengers enter a landmark or stop on a desktop computer or public kiosk. For a journey with one change, the first bus must reach the transfer stop after the passenger boards, and the second must reach the destination after the transfer. It will show the transfer point, the next service and its direction together.
+
+For the example above, the passenger would see “At Lagankhel, take Route 2 towards Budhanilkantha. After Narayan Gopal Chowk, get off at Gangalal Hospital.” The passenger can read the full instructions on screen or scan a QR code to keep a copy.
+
+## 3. Wireframes
+
+## References
+
+Baato (n.d.) *[Baato Maps](https://baato.io/baato-maps)*. Public transport section. Accessed 30 December 2026.
+
+Sajha Yatayat (n.d.) *[Intracity Express](https://sajhayatayat.com.np/short-routes/)*. Routes 1, 2 and 3. Accessed 30 December 2026.
+
+Yadav, R.K., Gupta, A., Choudhary, P. and Parida, M. (2025) ‘[Service quality and personal attitudes as predictors of overall satisfaction with public buses: A case study in Kathmandu, Nepal](https://doi.org/10.1177/03611981241257256)’, *Transportation Research Record*, 2679(1), pp. 1785–1801.
